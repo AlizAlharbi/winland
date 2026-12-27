@@ -1,0 +1,26 @@
+name: Something is broken
+description: Report a bug
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: How can we make it happen again?
+  - type: input
+    attributes:
+      label: Winland and Windows version
+      placeholder: Winland 0.1.0, Windows 11 24H2
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Screens
+      description: How many, their resolution and scaling, if it is about how things look.
+  - type: textarea
+    attributes:
+      label: Crash report
+      description: The text of %LOCALAPPDATA%\Winland\crash.txt, if that file exists. Remove anything private first.
